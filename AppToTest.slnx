@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AppToTest/AppToTest.csproj" />
+  <Project Path="TestAppConsole/TestAppConsole.csproj" />
+</Solution>
